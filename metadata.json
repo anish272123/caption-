@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Everest Motion Pro",
+  "description": "Professional real-time caption \u0026 motion typography studio with 400+ editable presets, full property inspector, keyframes, 3D effects, and synced Web Audio sound FX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
